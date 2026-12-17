@@ -210,6 +210,9 @@ module coupler_mod
          'lf_tauy', vector_space, checkpoint_restart_flag)
 
     call add_cpl_field(depository, prognostic_fields, &
+         'lf_pmsl', vector_space, checkpoint_restart_flag)
+
+    call add_cpl_field(depository, prognostic_fields, &
          'lf_w10', vector_space, checkpoint_restart_flag)
 
     call add_cpl_field(depository, prognostic_fields, &

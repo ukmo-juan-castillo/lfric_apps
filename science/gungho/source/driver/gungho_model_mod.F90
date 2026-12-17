@@ -325,6 +325,8 @@ contains
                           id_as_name=.true.)
           call add_field( persistor%ckp_out, "lf_tauy", mode=CHECKPOINTING, operation="once", &
                           id_as_name=.true.)
+          call add_field( persistor%ckp_out, "lf_pmsl", mode=CHECKPOINTING, operation="once", &
+                          id_as_name=.true.)
           call add_field( persistor%ckp_out, "lf_w10", mode=CHECKPOINTING, operation="once", &
                           id_as_name=.true.)
           call add_field( persistor%ckp_out, "lf_solar", mode=CHECKPOINTING, operation="once", &
@@ -386,6 +388,8 @@ contains
         call add_field( persistor%ckp_inp, "lf_taux", mode=RESTARTING, operation="once", &
                         id_as_name=.true.)
         call add_field( persistor%ckp_inp, "lf_tauy", mode=RESTARTING, operation="once", &
+                        id_as_name=.true.)
+        call add_field( persistor%ckp_inp, "lf_pmsl", mode=RESTARTING, operation="once", &
                         id_as_name=.true.)
         call add_field( persistor%ckp_inp, "lf_w10", mode=RESTARTING, operation="once", &
                         id_as_name=.true.)

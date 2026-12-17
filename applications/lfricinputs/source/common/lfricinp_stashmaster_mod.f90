@@ -201,6 +201,7 @@ integer(kind=int64), public, parameter :: stashcode_ice_subl_cat      = 182
 integer(kind=int64), public, parameter :: stashcode_ls_snow_rate      = 187
 integer(kind=int64), public, parameter :: stashcode_conv_rain_rate    = 188
 integer(kind=int64), public, parameter :: stashcode_iceberg_calving   = 190
+integer(KIND=int64), public, parameter :: stashcode_cpl_mn_air_press  = 193
 integer(kind=int64), public, parameter :: stashcode_sstfrz            = 194
 integer(kind=int64), public, parameter :: stashcode_tstar_ice_cat_cpl = 195
 integer(kind=int64), public, parameter :: stashcode_riv_outflow_cpl   = 198

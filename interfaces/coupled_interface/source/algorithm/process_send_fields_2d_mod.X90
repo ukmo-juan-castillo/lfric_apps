@@ -124,6 +124,9 @@ module process_send_fields_2d_mod
       case ("lf_tauy")
         call invoke(setval_X(fld, dep_fld), &
                     inc_a_times_X( r_acc_step, fld ) )
+      case ("lf_pmsl")
+        call invoke(setval_X(fld, dep_fld), &
+                    inc_a_times_X( r_acc_step, fld ) )
       case ("lf_solar")
         ! Solar heat flux
         call invoke(setval_X(fld, dep_fld), &

@@ -53,7 +53,7 @@ use lfricinp_stashmaster_mod, only: &
     stashcode_cpl_sw_rad_sea,stashcode_cpl_sw_surf_sea,                       &
     stashcode_cpl_lw_rad_sea,stashcode_cpl_lw_surf_sea,                       &
     stashcode_cpl_xcomp_windstr,stashcode_cpl_ycomp_windstr,                  &
-    stashcode_can_conduct,                                                    &
+    stashcode_cpl_mn_air_press, stashcode_can_conduct,                        &
     stashcode_unfrozen_soil, stashcode_frozen_soil, stashcode_snow_soot_tile, &
     stashcode_can_water_tile, stashcode_rgrain, stashcode_tstar_tile,         &
     stashcode_snow_tile, stashcode_snow_grnd, stashcode_area_cf,              &
@@ -147,6 +147,7 @@ call map_field_name(stashcode_cpl_ycomp_windstr,'cpl_ycomp_windstr') ! stash 176
 call map_field_name(stashcode_ls_snow_rate, 'ls_snow_rate')          ! stash 187
 call map_field_name(stashcode_conv_rain_rate, 'conv_rain_rate')      ! stash 188
 call map_field_name(stashcode_can_conduct, 'surface_conductance')    ! stash 213
+call map_field_name(stashcode_cpl_mn_air_press, 'cpl_mn_air_press')  ! stash 193
 call map_field_name(stashcode_unfrozen_soil, 'unfrozen_soil_moisture')
                                                                      ! stash 214
 call map_field_name(stashcode_frozen_soil, 'frozen_soil_moisture')   ! stash 215
